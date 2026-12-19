@@ -1,0 +1,23 @@
+# Environment and configuration
+.env
+.env.*
+database_conn.php
+
+# Dependencies
+/vendor/
+/node_modules/
+forgot_password/vendor/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
